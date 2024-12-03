@@ -1,6 +1,6 @@
 # CourseMate UX Flow
 
-### Purpose: Describe the user experience flow, including the navigation and interaction within the app.
+## Purpose
 
 #### First Time
 - Start at the login/signup page
@@ -25,5 +25,7 @@
 
 
 
-Wireframes: Visual sketches of each app screen.
-App Screen Flow: Flowchart showing the sequence of user interactions and transitions between screens.
+## Wireframes: Visual sketches of each app screen.
+![image](https://github.com/user-attachments/assets/20318a89-289a-4916-ad6c-4905f744d33b)
+
+## App Screen Flow: Flowchart showing the sequence of user interactions and transitions between screens.
