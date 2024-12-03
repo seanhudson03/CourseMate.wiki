@@ -29,4 +29,6 @@
 
 ## App Screen Flow: Flowchart showing the sequence of user interactions and transitions between screens.
 ![image](https://github.com/user-attachments/assets/20318a89-289a-4916-ad6c-4905f744d33b)
+![image](https://github.com/user-attachments/assets/02a69751-cf88-493f-b13c-31788eb0e55c)
+
 
