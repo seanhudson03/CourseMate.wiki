@@ -26,6 +26,7 @@
 
 
 ## Wireframes: Visual sketches of each app screen.
-![image](https://github.com/user-attachments/assets/20318a89-289a-4916-ad6c-4905f744d33b)
 
 ## App Screen Flow: Flowchart showing the sequence of user interactions and transitions between screens.
+![image](https://github.com/user-attachments/assets/20318a89-289a-4916-ad6c-4905f744d33b)
+
